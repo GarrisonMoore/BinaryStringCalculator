@@ -150,7 +150,7 @@ public class GUI {
         imagePanel.add(new JLabel(matrix), BorderLayout.CENTER);
 
         // Creating the main frame
-        JFrame frame = new JFrame("Binary String  Calculator");
+        JFrame frame = new JFrame("Binary String Calculator");
         // Setting the icon image to a binary/ matrix theme
         frame.setIconImage(matrix.getImage());
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
